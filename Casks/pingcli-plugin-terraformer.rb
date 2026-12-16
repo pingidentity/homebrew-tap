@@ -37,7 +37,12 @@ cask "pingcli-plugin-terraformer" do
 
   postflight_steps do
     on_macos do
-      run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/pingcli-terraformer"]
+      if_path_exists "{{staged_path}}/pingcli-terraformer_0.7.0_darwin_arm64" do
+        run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/pingcli-terraformer_0.7.0_darwin_arm64"]
+      end
+      if_path_exists "{{staged_path}}/pingcli-terraformer_0.7.0_darwin_amd64" do
+        run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/pingcli-terraformer_0.7.0_darwin_amd64"]
+      end
     end
   end
 
