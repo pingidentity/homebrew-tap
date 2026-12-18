@@ -5,41 +5,41 @@
 class Pingcli < Formula
   desc "The Ping CLI is a unified command line interface for configuring and managing Ping Identity Services."
   homepage "https://github.com/pingidentity/pingcli"
-  version "1.12.0"
+  version "1.12.1"
   license "Apache License 2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/pingidentity/pingcli/releases/download/v1.12.0/pingcli_1.12.0_darwin_amd64"
-      sha256 "e9ec6583e0b72d7b06adec9350c97d55fffb40f504e008a17c7571649de440c5"
+      url "https://github.com/pingidentity/pingcli/releases/download/v1.12.1/pingcli_1.12.1_darwin_amd64"
+      sha256 "4373702ca90fa944f0cc1d97d9f472319d21fcac2530f509b250d5a354f8e6d8"
 
       define_method(:install) do
-        bin.install "pingcli_1.12.0_darwin_amd64" => "pingcli"
+        bin.install "pingcli_1.12.1_darwin_amd64" => "pingcli"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/pingidentity/pingcli/releases/download/v1.12.0/pingcli_1.12.0_darwin_arm64"
-      sha256 "9e2b473a6e26778e9cd909272b19bfedc1237da57f9606e6f2d66b6176695fe3"
+      url "https://github.com/pingidentity/pingcli/releases/download/v1.12.1/pingcli_1.12.1_darwin_arm64"
+      sha256 "d6aea30a7d26df58078bc2e55513c8bae978ae93227a0d5928e9ce427ad9444b"
 
       define_method(:install) do
-        bin.install "pingcli_1.12.0_darwin_arm64" => "pingcli"
+        bin.install "pingcli_1.12.1_darwin_arm64" => "pingcli"
       end
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/pingidentity/pingcli/releases/download/v1.12.0/pingcli_1.12.0_linux_amd64"
-      sha256 "2f8710613fc85198083fad8c8c68bf351db9bddbe6bb37dfd2aa8e5eadab4b91"
+      url "https://github.com/pingidentity/pingcli/releases/download/v1.12.1/pingcli_1.12.1_linux_amd64"
+      sha256 "2cf80a891683a2a216ee45f23881add57b093e3400975a2d5625b87c5e8b30de"
       define_method(:install) do
-        bin.install "pingcli_1.12.0_linux_amd64" => "pingcli"
+        bin.install "pingcli_1.12.1_linux_amd64" => "pingcli"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/pingidentity/pingcli/releases/download/v1.12.0/pingcli_1.12.0_linux_arm64"
-      sha256 "a8328a8abcdaa2fce3744f9079e052d19d4862c09095a221216a68c7103fe845"
+      url "https://github.com/pingidentity/pingcli/releases/download/v1.12.1/pingcli_1.12.1_linux_arm64"
+      sha256 "77d90c994ff48bca96f208f03841b5e7383a45f16808f74d7ca7cfff23ff5dc4"
       define_method(:install) do
-        bin.install "pingcli_1.12.0_linux_arm64" => "pingcli"
+        bin.install "pingcli_1.12.1_linux_arm64" => "pingcli"
       end
     end
   end
